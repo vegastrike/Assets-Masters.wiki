@@ -1,8 +1,8 @@
 
-# Small Ships (airplane equivalent)
-This includes fighters, scouts, bombers, etc.
-Crew is typically 1-5. 
-Mass is up to 120T.
+# Small Ships (airplane equivalent)<br/>
+This includes fighters, scouts, bombers, etc.<br/>
+Crew is typically 1-10 (Turret gunners).<br/>
+Mass is up to 120T.<br/>
 
 | Type          | Mass| Crew | Type          | Mass |Crew |
 |---            |---  |--- |---              |---   |---  |
@@ -18,3 +18,17 @@ Mass is up to 120T.
 | Light Troop Transport | 60   | 4   | GD/LM F16    | 14  | 3-4 |
 | Medium Troop Transport| 80   | 7   | LM C130      | 34  | 14  |
 | Heavy Troop Transport | 120  | 10  | Boeing C17   | 128 | 3   |
+
+# Large Ships (ship) equivalent)<br/>
+This includes destroyers, cruisers, battleships, etc.<br/>
+Crew is in the hundreds for larger classes.<br/>
+Mass is 100T and up.<br/>
+
+| Type          | Mass | Crew | Type              | Mass  |Crew   |
+|---            |---   |---   |---                |---    |---    |
+| Missile Boat  | 250  | 30   | Osa class         | 192   | 28    |
+| Corvette      | 1000 | 100  | Pohang class      | 950   | 95    |
+| Frigate       | 4000 | 250  | Oliver hazard cl. | 4100  | 205   |
+| Destroyer     | 8000 | 350  | Arleigh Burke cl. | 8100  | 280   |
+| Cruiser       | 16000| 500  | California cl.    | 10000 | 580   |
+| Battleship    | 50000| 1000 | Iowa cl.          | 48000 | 1800  |
